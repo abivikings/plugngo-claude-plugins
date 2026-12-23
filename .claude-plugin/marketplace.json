@@ -1,0 +1,12 @@
+{
+  "name": "plugngo",
+  "description": "Claude Code plugins from PlugNGo",
+  "owner": { "name": "PlugNGo", "url": "https://agent.plugngo.one" },
+  "plugins": [
+    {
+      "name": "plugngo",
+      "source": "./plugins/plugngo",
+      "description": "Ask about your business, get a daily brief, create reports and manage follow-ups with PlugNGo Business Agent."
+    }
+  ]
+}
