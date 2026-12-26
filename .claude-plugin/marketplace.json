@@ -6,7 +6,7 @@
     {
       "name": "plugngo",
       "source": "./plugins/plugngo",
-      "description": "Ask about your business, get a daily brief, create reports and manage follow-ups with PlugNGo Business Agent."
+      "description": "Ask about your business, change orders, stock, bookings and more, get a daily brief, create reports and manage follow-ups with PlugNGo Business Agent."
     }
   ]
 }
