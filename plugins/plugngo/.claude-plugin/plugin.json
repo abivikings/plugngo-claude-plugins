@@ -1,8 +1,9 @@
 {
   "name": "plugngo",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Ask about your business, change orders, stock, bookings and more, get a daily brief, create reports and manage follow-ups with PlugNGo Business Agent.",
   "author": { "name": "PlugNGo", "url": "https://agent.plugngo.one" },
+  "license": "MIT",
   "icon": "./icon.png",
   "homepage": "https://agent.plugngo.one",
   "documentationUrl": "https://github.com/abivikings/plugngo-claude-plugins/tree/main/plugins/plugngo",

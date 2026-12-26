@@ -33,3 +33,7 @@ You can also just ask; Claude picks the right skill.
 - Business data Claude reads becomes part of your Claude conversation.
 - To disconnect, open Business Agent → Settings → Connect to Claude.
 - [Privacy policy](https://plugngo.one/privacy/business-agent/)
+
+## Licence
+
+The files in this plugin are under the [MIT licence](LICENSE). The PlugNGo service, name and logo are not covered by it.
